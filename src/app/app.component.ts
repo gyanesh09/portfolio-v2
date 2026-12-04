@@ -97,15 +97,15 @@ export class AppComponent implements AfterViewInit, OnDestroy {
     },
     {
       category: 'Frameworks & Libraries',
-      skills: ['LangChain', 'LangGraph', 'OpenAI', 'Azure OpenAI', 'FastAPI', 'FastMCP', 'Spring AI', 'Angular']
+      skills: ['LangChain', 'LangGraph', 'OpenAI', 'Azure OpenAI', 'FastAPI', 'FastMCP', 'Spring AI', 'Angular', 'Presidio']
     },
     {
       category: 'Data & Search',
-      skills: ['PostgreSQL', 'MongoDB', 'Snowflake', 'DuckDB', 'Polars', 'FAISS', 'PgVector', 'OpenSearch']
+      skills: ['PostgreSQL', 'MongoDB', 'Snowflake', 'DuckDB', 'Polars', 'FAISS', 'PgVector', 'OpenSearch', 'SQLGlot', 'Redis', 'Neo4j']
     },
     {
       category: 'Cloud, Delivery & Tools',
-      skills: ['Azure', 'Docker', 'Kubernetes', 'Jenkins', 'GitHub Actions', 'SonarQube', 'Cycode', 'Datadog', 'Artifactory', 'Confluence', 'Git', 'Bitbucket']
+      skills: ['Azure', 'Docker', 'Kubernetes', 'Jenkins', 'GitHub Actions', 'GitHub', 'Coralogix', 'SonarQube', 'Cycode', 'Datadog', 'Artifactory', 'Confluence', 'Git', 'Bitbucket']
     }
   ];
 
