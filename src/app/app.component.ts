@@ -93,7 +93,7 @@ export class AppComponent implements AfterViewInit, OnDestroy {
     },
     {
       category: 'AI & LLM Engineering',
-      skills: ['Agentic AI', 'Multi-agent systems', 'MCP', 'A2A', 'RAG', 'Prompt engineering', 'Semantic search', 'HITL', 'AI evaluation']
+      skills: ['Agentic AI', 'Multi-agent systems', 'MCP', 'A2A', 'RAG', 'Harness engineering', 'Semantic search', 'HITL', 'AI evaluation']
     },
     {
       category: 'Frameworks & Libraries',
